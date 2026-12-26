@@ -10,13 +10,10 @@ from pathlib import Path
 app = FastAPI(title="Loan Approval Prediction API")
 
 # Allow Next.js frontend to connect
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+allow_origins=[
+    "http://localhost:3000",
+    "https://loan-approval-predictor-frontend.vercel.app"
+],
 
 # Load saved model and preprocessor
 BASE_DIR = Path(__file__).resolve().parent.parent
