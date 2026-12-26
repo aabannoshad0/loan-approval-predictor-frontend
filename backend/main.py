@@ -12,8 +12,10 @@ app = FastAPI(title="Loan Approval Prediction API")
 # Allow Next.js frontend to connect
 allow_origins=[
     "http://localhost:3000",
-    "https://loan-approval-predictor-frontend.vercel.app"
+    "https://loan-approval-predictor-frontend.vercel.app",
+    "https://loan-approval-predictor-frontend-83oadu3v7-aabannoshad0-4771.vercel.app"
 ],
+
 
 # Load saved model and preprocessor
 BASE_DIR = Path(__file__).resolve().parent.parent
